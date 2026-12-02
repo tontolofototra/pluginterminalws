@@ -1,0 +1,22 @@
+{
+  "name": "pluginterminalws",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Webterminal plugin for remote terminal control through WebSocketLinker",
+  "license": "MIT",
+  "exports": "./src/plugin.js",
+  "bin": {
+    "pluginterminalws": "./example.js"
+  },
+  "scripts": {
+    "start": "node example.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.3"
+  }
+}
